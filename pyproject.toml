@@ -8,10 +8,10 @@ keywords = ["AWS", "EC2", "command line", "cli"]
 classifiers = ["License :: OSI Approved :: MIT License"]
 requires-python = ">=3.10"
 dependencies = [
-    "boto3==1.43.121",
+    "boto3==1.44.13",
     "importlib_resources==7.1.0",
     "pytoml==0.1.21",
-    "pytz==2026.5",
+    "pytz==2026.6",
     "requests==2.34.2",
     "rich==15.0.0",
     "typing_extensions==4.16.0",
@@ -24,13 +24,13 @@ dev = [
     "cogapp~=3.6",
     "dirty-equals~=0.11",
     # pinned because of https://github.com/getmoto/moto/issues/9160
-    "moto[ec2]==5.2.5",
-    "prek~=0.5.7",
+    "moto[ec2]==5.2.6",
+    "prek~=0.5.12",
     "pyright==1.1.414",
-    "pyfakefs~=6.2",
+    "pyfakefs~=6.3",
     "pytest~=9.2",
     "pytest-mock~=3.17",
-    "ruff~=0.17.3",
+    "ruff~=0.17.6",
     "twine~=7.0",
 ]
 
